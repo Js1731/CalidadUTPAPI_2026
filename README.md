@@ -1,8 +1,11 @@
 ## Ejecucion de pruebas de stryker
 
 Suite original de A1: npx stryker run stryker.original.config.json
+
 Suite corregida manualmente por tests de mutacion: npx stryker run stryker.usuario.config.json
+
 Suite generada por modelo de IA: npx stryker run stryker.modeloSinModificaciones.config.json
+
 Suite de IA corregida: npx stryker run stryker.modeloConModificaciones.config.json
 
 Trabajado en version de node 22.12.0
