@@ -1,3 +1,12 @@
+## Ejecucion de pruebas de stryker
+
+Suite original de A1: npx stryker run stryker.original.config.json
+Suite corregida manualmente por tests de mutacion: npx stryker run stryker.usuario.config.json
+Suite generada por modelo de IA: npx stryker run stryker.modeloSinModificaciones.config.json
+Suite de IA corregida: npx stryker run stryker.modeloConModificaciones.config.json
+
+Trabajado en version de node 22.12.0
+
 ## Instalación
 
 Deben tener `npm` instalado en su máquina. Para eso, sigan las indicaciones en la siguiente página: [Downloading and installing Node.js and npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
@@ -10,7 +19,7 @@ Una vez instalado `npm`, deben ejecutar los siguientes comandos en la consola:
 npm install
 ```
 
-2. Levantar el servidor:
+1. Levantar el servidor:
 
 ```bash
 npm start

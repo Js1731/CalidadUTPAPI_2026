@@ -12,7 +12,7 @@
     "enableFindRelatedTests": false,
     "config": {
       "testMatch": [
-        "**/tests/services/cartService.modeloSinModificaciones.test.js"
+        "**/tests/services/cartService.usuario.test.js"
       ]
     }
   },
@@ -26,11 +26,6 @@
     "*.rar"
   ],
   "mutate": [
-    "./**/*.js",
-    "!tests/**/*.js",
-    "!node_modules/**/*.js",
-    "!coverage/**/*.js",
-    "!reports/**/*.js",
-    "!Entregable/**/*.js"
+    "services/cartService.js"
   ]
 }
