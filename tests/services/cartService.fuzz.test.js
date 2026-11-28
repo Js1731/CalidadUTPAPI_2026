@@ -33,7 +33,7 @@ describe('Propiedad / Fuzzing sobre CartService.addItemToCart', () => {
         const result = await CartService.addItemToCart(1, 10, quantity);
         expect(result.quantity).toBe(cantidadTotalEnCarrito);
 
-        if (existingQty > 1) {
+        if (existingQty > 0) {
           expect(saveMock).toHaveBeenCalledTimes(1);
           expect(createSpy).not.toHaveBeenCalled();
         } else {
