@@ -16,6 +16,7 @@
     "@sequelize/sqlite3": "^7.0.0-alpha.43",
     "body-parser": "^1.20.3",
     "express": "^4.21.1",
+    "fast-check": "^4.11.0",
     "sequelize": "^6.37.5",
     "sqlite3": "^5.1.7"
   },
